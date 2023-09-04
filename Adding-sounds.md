@@ -1,4 +1,3 @@
-# Adding a new sound for a custom RecipeType
 Sounds are loaded and used in the mod based on their RecipeType names. If you've added a new machine or multiblock, you've most likely already done this [here](https://github.com/AztechMC/Modern-Industrialization/blob/master/docs/ADDING_MACHINES.md#registering-a-recipe-type). For the sake of this example, I'll build off of the Pyrolyse Oven example provided in the Modern Industrialization documentation. 
 
 ## Adding your sound

@@ -1,4 +1,4 @@
-Sounds are loaded and used in the mod based on their RecipeType names. If you've added a new machine or multiblock, you've most likely already done this [here](https://github.com/AztechMC/Modern-Industrialization/blob/master/docs/ADDING_MACHINES.md#registering-a-recipe-type). For the sake of this example, I'll build off of the Pyrolyse Oven example provided in the Modern Industrialization documentation. 
+Sounds are loaded and used in the mod based on their RecipeType names. If you've added a new machine or multiblock, you've most likely already done this [here](https://github.com/AztechMC/Modern-Industrialization/blob/master/docs/ADDING_MACHINES.md#registering-a-recipe-type).
 
 ## Adding your sound
 Sound files will be placed in the `kubejs/assets/mi_sound_addon/sounds` folder. If you do not have the `mi_sound_addon` and it's `sounds` subfolder, you will need to create them. Sound files must be in the `.ogg` file format. The name of the file in this location does not matter, as you will be defining the path to the resource in the next part. The file name does need to be all lowercase however.

@@ -42,3 +42,13 @@ MISoundAddons.modifySounds(e => {
 `modifyVolume` changes the volume of the sound, on a scale from `0.0 - 1.0`. (I think you can go above 1.0, but it can make the sound extremely loud, use with caution).
 
 You can ommit the namespace part if the recipetype belongs to the `modern_industrialization` namespace.
+
+## Adding custom generator sounds
+If you add a custom generator through [MI's built in KubeJS implementation](https://github.com/AztechMC/Modern-Industrialization/blob/1.21.x/docs/ADDING_MACHINES.md#adding-a-single-block-generator), you can add a custom sound to it using the following startup script:
+```
+MISoundAddons.modifySounds(event => {
+    event.registerGeneratorSound("your_namespace:your_generator_id", 20, 1.0);
+});
+```
+
+Note that the parameters for this method are BlockId, SoundDuration, and SoundVolume. SoundDuration is in ticks (20 ticks per second). 

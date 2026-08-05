@@ -51,4 +51,4 @@ MISoundAddons.modifySounds(event => {
 });
 ```
 
-Note that the parameters for this method are BlockId, SoundDuration, and SoundVolume. SoundDuration is in ticks (20 ticks per second). 
+Note that the parameters for this method are BlockId, SoundDuration, and SoundVolume. SoundDuration is in ticks (20 ticks per second). You will still need to add the sound as before for it to be recognized.
